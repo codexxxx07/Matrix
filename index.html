@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Matrix Rain Effect</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="c"></canvas>
+
+  <div class="ui" id="ui">
+    <h4>Matrix Rain — Controls</h4>
+
+    <div class="row">
+      <label>Speed</label>
+      <input id="speed" type="range" min="0.2" max="5" step="0.1" value="1.6" />
+    </div>
+
+    <div class="row">
+      <label>Font</label>
+      <input id="fontSize" type="range" min="8" max="40" step="1" value="18" />
+    </div>
+
+    <div class="row">
+      <label>Alpha</label>
+      <input id="fade" type="range" min="0.02" max="0.2" step="0.01" value="0.06" />
+    </div>
+
+    <div style="display:flex; gap:8px; margin-top:8px;">
+      <div id="toggle" class="btn">Pause</div>
+      <div id="randomize" class="btn">Randomize</div>
+    </div>
+
+    <div class="hint">Click canvas to pause/resume. Resize window to adjust.</div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
