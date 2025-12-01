@@ -1,5 +1,3 @@
-// MATRIX RAIN JAVASCRIPT
-
 const canvas = document.getElementById('c');
 const ctx = canvas.getContext('2d', { alpha: true });
 
@@ -8,8 +6,6 @@ let H = innerHeight;
 canvas.width = W;
 canvas.height = H;
 
-// Character set: Katakana + alphanumeric
-// Character set: Only keyboard characters (no Japanese)
 const charset = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789@#$%&*()<>/?\\|[]{}-=+_!%^&*~:;.,'\"`".split('');
 
 
@@ -137,3 +133,4 @@ canvas.addEventListener('contextmenu', ev => {
   uiVisible = !uiVisible;
   document.getElementById('ui').style.display = uiVisible ? 'block' : 'none';
 });
+
